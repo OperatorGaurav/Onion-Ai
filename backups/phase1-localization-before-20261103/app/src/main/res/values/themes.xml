@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.OnionAI" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/onionai_startup_background</item>
+    </style>
+
+    <style name="Theme.OnionAI.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/onionai_startup_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.OnionAI</item>
+    </style>
+</resources>
